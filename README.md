@@ -1,4 +1,4 @@
-<h1 align="center">Hi, ich bin Sonja Waldenspuhl 😊</h1>
+<h1 align="center">Hi, ich bin Sonja Waldenspuhl</h1>
 <p align="center">
   <b>Softwareentwicklerin aus Kiel</b> · Informatik an der CAU Kiel · Gründerin von Kielstack
 </p>
