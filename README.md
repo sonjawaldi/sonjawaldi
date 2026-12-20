@@ -34,7 +34,7 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 <img src="https://skillicons.dev/icons?i=ts,js,html,css,python" alt="Sprachen"><br>
 
 **Frameworks**<br>
-<img src="https://skillicons.dev/icons?i=angular" alt="Frameworks"><br>
+<img src="https://skillicons.dev/icons?i=angular,tailwind" alt="Frameworks"><br>
 
 **Datenbanken**<br>
 <img src="https://skillicons.dev/icons?i=postgres" alt="Datenbanken"><br>
