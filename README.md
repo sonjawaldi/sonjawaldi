@@ -36,6 +36,11 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 **Frameworks**<br>
 <img src="https://skillicons.dev/icons?i=angular" alt="Frameworks"><br>
 
+**Datenbanken**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/IBM%20Db2-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Db2">
+<img src="https://img.shields.io/badge/H2-1021FF?style=for-the-badge" alt="H2"><br>
+
 **DevOps und Tools**<br>
 <img src="https://skillicons.dev/icons?i=docker,git,github,linux" alt="DevOps und Tools">
 
