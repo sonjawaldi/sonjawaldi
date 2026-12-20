@@ -47,13 +47,6 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 | [**vereinleicht**](https://github.com/sonjawaldi/vereinleicht) | Digitale Lösungen für Vereine |
 | [**websiteSonja**](https://github.com/sonjawaldi/websiteSonja) | Meine persönliche Website |
 
-### 📊 GitHub-Statistik
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonjawaldi&show_icons=true&hide_border=true&count_private=true&locale=de" alt="GitHub Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonjawaldi&layout=compact&hide_border=true&locale=de" alt="Top-Sprachen">
-</p>
-
 ---
 
 <p align="center"><i>Lust auf ein Projekt zusammen? Schreib mir gern, ich freue mich! ✨</i></p>
