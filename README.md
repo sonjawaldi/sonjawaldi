@@ -40,7 +40,7 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 <img src="https://skillicons.dev/icons?i=postgres" alt="Datenbanken"><br>
 
 **DevOps und Tools**<br>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux" alt="DevOps und Tools">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux" alt="DevOps und Tools">
 
 ### 📌 Ausgewählte Projekte
 
