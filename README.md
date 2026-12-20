@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://sonjawaldenspuhl.de"><img src="https://img.shields.io/badge/Website-sonjawaldenspuhl.de-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://kielstack.de"><img src="https://img.shields.io/badge/Kielstack-kielstack.de-1E293B?style=flat-square" alt="Kielstack"></a>
-  <a href="https://de.linkedin.com/in/sonja-waldenspuhl-a98134247"><img src="https://img.shields.io/badge/LinkedIn-Sonja%20Waldenspuhl-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:business@sonjawaldenspuhl.de"><img src="https://img.shields.io/badge/E--Mail-business%40sonjawaldenspuhl.de-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-Mail"></a>
+  <a href="https://sonjawaldenspuhl.de"><img src="assets/badge-website.svg" alt="Website" height="44"></a>
+  <a href="https://kielstack.de"><img src="assets/badge-kielstack.svg" alt="Kielstack" height="44"></a>
+  <a href="https://de.linkedin.com/in/sonja-waldenspuhl-a98134247"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="44"></a>
+  <a href="mailto:business@sonjawaldenspuhl.de"><img src="assets/badge-mail.svg" alt="E-Mail" height="44"></a>
 </p>
 
 ---
