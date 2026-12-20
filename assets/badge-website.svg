@@ -4,10 +4,7 @@
     <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
   </defs>
   <rect x="1" y="1" width="148" height="42" rx="12" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
-  <g transform="translate(16,10)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round">
-    <circle cx="12" cy="12" r="10"/>
-    <ellipse cx="12" cy="12" rx="4.2" ry="10"/>
-    <path d="M2 12h20M4 6.5h16M4 17.5h16"/>
-  </g>
+  <rect x="14" y="8" width="28" height="28" rx="7" fill="#FFFFFF"/>
+  <image x="17" y="11.5" width="22" height="20.5" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABoCAMAAAAeu4SPAAABIFBMVEUiT20eZ5EqIyISN18Ya58Va6ETbKUTmtkVk8wUN10OHC8MHDMeMVMag7cOOmV4AgIMIz0cUnj/AAASl7gWgrsSgr4ZkcQUwf9qamoAP78AVQAAf9QAv/9IJEhVVQCq//8AAAAPMVYQLEsORHcNOmcQdrYPaqgRh8gPVo8AAFUAVVUAAP8AAH8SltcAPj4PKUYRp+gSGywAAD0Af38AVaoQKUYA//8OTIIQIjgPYZ0SIzcPGiwQIzsRKEUAPn0UIjQBfr4xAAASRHIYaJgTtvcAqv8YGSkPIzsPIzoVV4oAqqoVGBUSR3cAf/8WN1YVR3QURnQSKkcVM1QRNFoXRnAQfcEYJjETWI4RV40Uda5UAAATKkgaOFQUWY0pOE8UK0cmuvmfAAAAYHRSTlMcJg2jXp3R56hjZI0bYcwD6FoBKZ3gaf8CBAMGBAcDAwD9+/z8/Pv8/AMDAQL7BND9MAQCA7AB/G35TEyOkAQxBAWvTf0DE67FdgMP0gIwcY5uTtNS/hSv0rEDURWQEi9ceWPfAAAMcElEQVR42rUaiULiyhJtIIC4jOPM3Llvv03YSSAihE12FVQUUHHf/v8vXlV3Z4NEI3rLGRUhOOl0uru6a+8l4V/qtmJPiPpEqPYQqCJbYwU+Q5EJ1nFvQhdoYypMWYAYNUHSZIIqywSQlVgE0Aocx0kyIAgOgSDAXR7dQSSSJ00jjkDAjwRBkdWImAcHpAxUICPEFEj+J2DhR8CZkkQT0zOP5mgyI9gokuYqpmRBAj5ToiUHRQBKB5mW1JCY5fkTkYkDwAkkNSNKh48DTRKCtGBkpMFPI04ZkCOB+IZFRP3MYFh8hZNgskN0HG4Ejj+WDdVEEeiBLsNJRPsqvwUyMIc7l4oXk1uMVnIp9wLeVkkTnn4DUbNCmf5sVLnLpBqkrpnR9fs4IGIyfPrz5qFmj3kpuGlxPNRKvG8OebMjXx+FwBYbmzAaT5Z3GdmPF3dEGJaBNOwbkLIBsElbEcuGD0hOZHDIgGZ0t6VvTnxS1Aj/V2FxEyZvAAAAAElFTkSuQmCC"/>
   <text x="52" y="27.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Website</text>
 </svg>
