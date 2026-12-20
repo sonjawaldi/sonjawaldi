@@ -18,6 +18,13 @@
 - **[VereinLeicht](https://vereinleicht.de):** digitale Lösungen, die Vereinsarbeit einfacher machen
 - **KI-gestützte Entwicklung:** ich baue viel mit KI und gebe darüber Coachings
 
+### 💼 Was Kielstack für dich tun kann
+
+- **Websites:** moderne, schnelle Webseiten für Unternehmen und Selbstständige
+- **Web-Anwendungen:** individuelle Software, die zu deinen Abläufen passt
+- **Vereinslösungen:** mit VereinLeicht wird Vereinsarbeit digital einfacher
+- **Coaching:** KI-gestützte Softwareentwicklung, praxisnah vermittelt
+
 ### 🌱 Was ich mitbringe
 
 - Mehrere Jahre Software Engineering bei **REWE Digital**: erst Fullstack im Bereich Logistik, dann Entwicklung einer **Angular-Komponentenbibliothek**
@@ -49,6 +56,15 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 | [**kielstack**](https://github.com/sonjawaldi/kielstack) | Website meiner Web-Agentur Kielstack |
 | [**vereinleicht**](https://github.com/sonjawaldi/vereinleicht) | Digitale Lösungen für Vereine |
 | [**websiteSonja**](https://github.com/sonjawaldi/websiteSonja) | Meine persönliche Website |
+
+### 📫 Kontakt
+
+Du brauchst eine Website oder eine Web-Anwendung? Dann schreib mir:
+
+<p>
+  <a href="https://kielstack.de"><img src="https://img.shields.io/badge/Zu%20Kielstack-kielstack.de-1E293B?style=for-the-badge" alt="Kielstack"></a>
+  <a href="mailto:business@sonjawaldenspuhl.de"><img src="https://img.shields.io/badge/E--Mail%20schreiben-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail schreiben"></a>
+</p>
 
 ---
 
