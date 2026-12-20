@@ -62,8 +62,8 @@ Angular, TypeScript, KI-gestützter Softwareentwicklung und dazu, wie man als En
 Du brauchst eine Website oder eine Web-Anwendung? Dann schreib mir:
 
 <p>
-  <a href="https://kielstack.de"><img src="https://img.shields.io/badge/Zu%20Kielstack-kielstack.de-1E293B?style=for-the-badge" alt="Kielstack"></a>
-  <a href="mailto:business@sonjawaldenspuhl.de"><img src="https://img.shields.io/badge/E--Mail%20schreiben-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-Mail schreiben"></a>
+  <a href="https://kielstack.de"><img src="assets/button-kielstack.svg" alt="Zu Kielstack: kielstack.de" height="56"></a>
+  <a href="mailto:business@sonjawaldenspuhl.de"><img src="assets/button-mail.svg" alt="E-Mail schreiben: business@sonjawaldenspuhl.de" height="56"></a>
 </p>
 
 ---
